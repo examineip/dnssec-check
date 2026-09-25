@@ -1,0 +1,847 @@
+{
+ "captured": "2026-09-25",
+ "note": "Real DNS-over-HTTPS JSON responses captured on the date above. Regression fixtures, not a live check: zones rotate keys and change configuration.",
+ "responses": {
+  "cloudflare|cloudflare.com|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 278,
+     "data": "104.16.133.229",
+     "name": "cloudflare.com",
+     "type": 1
+    },
+    {
+     "TTL": 278,
+     "data": "104.16.132.229",
+     "name": "cloudflare.com",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "cloudflare.com",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "cloudflare|dnssec-failed.org|A|": {
+   "AD": false,
+   "CD": false,
+   "Comment": [
+    "EDE(9): DNSKEY Missing no SEP matching the DS found for dnssec-failed.org."
+   ],
+   "Question": [
+    {
+     "name": "dnssec-failed.org",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 2,
+   "TC": false
+  },
+  "cloudflare|google.com|A|": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 224,
+     "data": "192.178.24.174",
+     "name": "google.com",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "google.com",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "cloudflare|ietf.org|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "104.16.44.99",
+     "name": "ietf.org",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "104.16.45.99",
+     "name": "ietf.org",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "ietf.org",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "cloudflare|isc.org|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "151.101.3.42",
+     "name": "isc.org",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "151.101.67.42",
+     "name": "isc.org",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "151.101.131.42",
+     "name": "isc.org",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "151.101.195.42",
+     "name": "isc.org",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "isc.org",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "cloudflare|nic.cz|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 1800,
+     "data": "217.31.205.50",
+     "name": "nic.cz",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "nic.cz",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|cloudflare.com|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 268,
+     "data": "104.16.133.229",
+     "name": "cloudflare.com.",
+     "type": 1
+    },
+    {
+     "TTL": 268,
+     "data": "104.16.132.229",
+     "name": "cloudflare.com.",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "cloudflare.com.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|cloudflare.com|A|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 238,
+     "data": "104.16.132.229",
+     "name": "cloudflare.com.",
+     "type": 1
+    },
+    {
+     "TTL": 238,
+     "data": "104.16.133.229",
+     "name": "cloudflare.com.",
+     "type": 1
+    }
+   ],
+   "CD": true,
+   "Question": [
+    {
+     "name": "cloudflare.com.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|cloudflare.com|DNSKEY|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 2484,
+     "data": "257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==",
+     "name": "cloudflare.com.",
+     "type": 48
+    },
+    {
+     "TTL": 2484,
+     "data": "256 3 13 oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA==",
+     "name": "cloudflare.com.",
+     "type": 48
+    }
+   ],
+   "CD": true,
+   "Question": [
+    {
+     "name": "cloudflare.com.",
+     "type": 48
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|cloudflare.com|DS|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 2035,
+     "data": "2371 13 2 32996839A6D808AFE3EB4A795A0E6A7A39A76FC52FF228B22B76F6D63826F2B9",
+     "name": "cloudflare.com.",
+     "type": 43
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "cloudflare.com.",
+     "type": 43
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|dnssec-failed.org|A|": {
+   "AD": false,
+   "CD": false,
+   "Comment": "DNSSEC validation failure. Check http://dnsviz.net/d/dnssec-failed.org/dnssec/ and http://dnssec-debugger.verisignlabs.com/dnssec-failed.org for errors",
+   "Question": [
+    {
+     "name": "dnssec-failed.org.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 2,
+   "TC": false,
+   "extended_dns_errors": [
+    {
+     "extra_text": "No DNSKEY matches DS RRs of dnssec-failed.org",
+     "info_code": 9
+    }
+   ]
+  },
+  "google|dnssec-failed.org|A|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 291,
+     "data": "96.99.227.255",
+     "name": "dnssec-failed.org.",
+     "type": 1
+    }
+   ],
+   "CD": true,
+   "Comment": "Response from 69.252.250.103.",
+   "Question": [
+    {
+     "name": "dnssec-failed.org.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|dnssec-failed.org|DNSKEY|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 3600,
+     "data": "256 3 13 +q1YaNu7nKJuMoQ4oAIqg4fvrSwFb/qeEu/2x6KX+r8Rnv0eC448+PnP9KoI1IETn4W9I7ilBxWsENtLUqxRUg==",
+     "name": "dnssec-failed.org.",
+     "type": 48
+    },
+    {
+     "TTL": 3600,
+     "data": "257 3 13 1CcdGV2EigL5bsrPpkSvYHzyfYR1udWKZtWHU9EQXMrbtKglmUDYKKkwwajHQQ7TAMIit/vQbCrh4SPkxLbhgg==",
+     "name": "dnssec-failed.org.",
+     "type": 48
+    }
+   ],
+   "CD": true,
+   "Comment": "Response from 69.252.250.103.",
+   "Question": [
+    {
+     "name": "dnssec-failed.org.",
+     "type": 48
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|dnssec-failed.org|DS|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 3600,
+     "data": "42069 13 2 62726F6B656E20636861696E206F662074727573742073656E642068656C7021",
+     "name": "dnssec-failed.org.",
+     "type": 43
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 199.249.120.1.",
+   "Question": [
+    {
+     "name": "dnssec-failed.org.",
+     "type": 43
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|google.com|A|": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 124,
+     "data": "142.250.130.100",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 124,
+     "data": "142.250.130.139",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 124,
+     "data": "142.250.130.101",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 124,
+     "data": "142.250.130.113",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 124,
+     "data": "142.250.130.138",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 124,
+     "data": "142.250.130.102",
+     "name": "google.com.",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "google.com.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|google.com|A|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "142.250.109.139",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "142.250.109.101",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "142.250.109.102",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "142.250.109.100",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "142.250.109.113",
+     "name": "google.com.",
+     "type": 1
+    },
+    {
+     "TTL": 300,
+     "data": "142.250.109.138",
+     "name": "google.com.",
+     "type": 1
+    }
+   ],
+   "CD": true,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "google.com.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|google.com|DNSKEY|cd": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 60,
+     "data": "ns1.google.com. dns-admin.google.com. 987384001 900 900 1800 60",
+     "name": "google.com.",
+     "type": 6
+    }
+   ],
+   "CD": true,
+   "Comment": "Response from 216.239.36.10.",
+   "Question": [
+    {
+     "name": "google.com.",
+     "type": 48
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|google.com|DS|": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 635,
+     "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1790314349 1800 900 604800 900",
+     "name": "com.",
+     "type": 6
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "google.com.",
+     "type": 43
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|ietf.org|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 269,
+     "data": "104.16.44.99",
+     "name": "ietf.org.",
+     "type": 1
+    },
+    {
+     "TTL": 269,
+     "data": "104.16.45.99",
+     "name": "ietf.org.",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "ietf.org.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|ietf.org|A|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 269,
+     "data": "104.16.45.99",
+     "name": "ietf.org.",
+     "type": 1
+    },
+    {
+     "TTL": 269,
+     "data": "104.16.44.99",
+     "name": "ietf.org.",
+     "type": 1
+    }
+   ],
+   "CD": true,
+   "Question": [
+    {
+     "name": "ietf.org.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|ietf.org|DNSKEY|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 911,
+     "data": "257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==",
+     "name": "ietf.org.",
+     "type": 48
+    },
+    {
+     "TTL": 911,
+     "data": "256 3 13 oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA==",
+     "name": "ietf.org.",
+     "type": 48
+    }
+   ],
+   "CD": true,
+   "Question": [
+    {
+     "name": "ietf.org.",
+     "type": 48
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|ietf.org|DS|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 3327,
+     "data": "2371 13 2 B1AE88AFF068DDEC3F7FF662F47D6599C74134425C67106E6C203942D6227EA4",
+     "name": "ietf.org.",
+     "type": 43
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "ietf.org.",
+     "type": 43
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|isc.org|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 190,
+     "data": "151.101.131.42",
+     "name": "isc.org.",
+     "type": 1
+    },
+    {
+     "TTL": 190,
+     "data": "151.101.67.42",
+     "name": "isc.org.",
+     "type": 1
+    },
+    {
+     "TTL": 190,
+     "data": "151.101.3.42",
+     "name": "isc.org.",
+     "type": 1
+    },
+    {
+     "TTL": 190,
+     "data": "151.101.195.42",
+     "name": "isc.org.",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "isc.org.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|isc.org|A|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 7,
+     "data": "151.101.3.42",
+     "name": "isc.org.",
+     "type": 1
+    },
+    {
+     "TTL": 7,
+     "data": "151.101.195.42",
+     "name": "isc.org.",
+     "type": 1
+    },
+    {
+     "TTL": 7,
+     "data": "151.101.131.42",
+     "name": "isc.org.",
+     "type": 1
+    },
+    {
+     "TTL": 7,
+     "data": "151.101.67.42",
+     "name": "isc.org.",
+     "type": 1
+    }
+   ],
+   "CD": true,
+   "Question": [
+    {
+     "name": "isc.org.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|isc.org|DNSKEY|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 2633,
+     "data": "256 3 13 1CS+VQcRn4lGTK+b3wDjVO0hFDx4DV7s3Q1Fwxuq9ahd255FRny4f4vdZOMMMxpbRH5Zhwoh/706IV0v9JwjlA==",
+     "name": "isc.org.",
+     "type": 48
+    },
+    {
+     "TTL": 2633,
+     "data": "257 3 13 zEoOfseNFDM+E8spu7RR2Ar/GzFqAehe4yapWLiv6McIUF6xmI5GcIQ3+uLAizS2cNWHt6EArVj8ogjtrRXwfw==",
+     "name": "isc.org.",
+     "type": 48
+    }
+   ],
+   "CD": true,
+   "Question": [
+    {
+     "name": "isc.org.",
+     "type": 48
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|isc.org|DS|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 442,
+     "data": "7250 13 2 A30B3F78B6DDE9A4A9A2AD0C805518B4F49EC62E7D3F4531D33DE697CDA01CB2",
+     "name": "isc.org.",
+     "type": 43
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "isc.org.",
+     "type": 43
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|nic.cz|A|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 503,
+     "data": "217.31.205.50",
+     "name": "nic.cz.",
+     "type": 1
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "nic.cz.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|nic.cz|A|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 1800,
+     "data": "217.31.205.50",
+     "name": "nic.cz.",
+     "type": 1
+    }
+   ],
+   "CD": true,
+   "Comment": "Response from 194.0.12.1.",
+   "Question": [
+    {
+     "name": "nic.cz.",
+     "type": 1
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|nic.cz|DNSKEY|cd": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 1800,
+     "data": "256 3 13 Gv9MvVsUd9NAV2t1pLUF5qiFwUaV87pGryu6MzAKtRsQ7BzokdEx/Gz5QiPYV3Z3UbxvNeouHn/gP8IxkBd3VQ==",
+     "name": "nic.cz.",
+     "type": 48
+    },
+    {
+     "TTL": 1800,
+     "data": "257 3 13 Hpu4xfZJ43G2gen4cJOZ4DFhaXFaMxLPa+dBceqkbdIaqADX9JLHW/CNpPV+GtgAMc2kHgNEJTaSAUhYG41tvQ==",
+     "name": "nic.cz.",
+     "type": 48
+    }
+   ],
+   "CD": true,
+   "Comment": "Response from 193.29.206.1.",
+   "Question": [
+    {
+     "name": "nic.cz.",
+     "type": 48
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google|nic.cz|DS|": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 187,
+     "data": "37589 13 2 262C8836D7309544DD6211D62B508FE5DA99B63CCAF7A22434ED28BFCEB56693",
+     "name": "nic.cz.",
+     "type": 43
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "nic.cz.",
+     "type": 43
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "dnssec-check",
+  "version": "1.0.0",
+  "description": "Tell signed, unsigned and broken DNSSEC apart over DNS-over-HTTPS, and when it is broken, show which DS record points at a key the zone does not publish.",
+  "main": "dnssec-check.js",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.js",
+    "live": "node tests/live.js"
+  },
+  "keywords": ["dnssec", "dns", "doh", "ds", "dnskey", "key-tag", "rfc4034", "servfail"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/examineip/dnssec-check.git"
+  },
+  "homepage": "https://tools.examineip.com/dnssec-checker/",
+  "engines": {
+    "node": ">=18"
+  }
+}
