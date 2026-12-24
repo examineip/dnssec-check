@@ -11,7 +11,7 @@ like the domain being down.
 One file, no dependencies. Works in Node 18+ and the browser, over DNS-over-HTTPS.
 
 ```js
-const dnssec = require('dnssec-check');
+const dnssec = require('./dnssec-check');
 
 await dnssec.check('dnssec-failed.org');
 // {
